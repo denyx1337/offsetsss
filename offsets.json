@@ -19,6 +19,7 @@
     "char_isdead": 240,
     "char_private": 16,
     "char_weapon": 336,
+    "char_reload": 344,
     "char_crouch": 352,
     "char_stance": 504,
     "char_pbm": 608,
